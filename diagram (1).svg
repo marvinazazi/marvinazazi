@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 315" width="860" height="315" role="img" aria-labelledby="title description">
+  <title id="title">Motorized test arm — measurement and data flow</title>
+  <desc id="description">A load cell feeds the HX711 analog-to-digital converter and then the ESP32. The ESP32 controls the motorized actuator and sends force in newtons and torque in newton meters over Wi-Fi to Python for data acquisition, statistical analysis, and plots.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8z" fill="#94a9c2"/>
+    </marker>
+    <marker id="arrow-wifi" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8z" fill="#67e8f9"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .heading { fill: #f0f6fc; font-size: 22px; font-weight: 700; }
+      .label { fill: #f0f6fc; font-size: 17px; font-weight: 650; }
+      .note { fill: #bbcadc; font-size: 12px; }
+      .sensor { fill: #162639; stroke: #3d5772; }
+      .main { fill: #12333f; stroke: #54c7d8; }
+      .motor { fill: #29283e; stroke: #766d9d; }
+      .wire { fill: none; stroke: #94a9c2; stroke-width: 1.8; marker-end: url(#arrow); }
+      .wire-wifi { stroke: #67e8f9; stroke-dasharray: 5 4; marker-end: url(#arrow-wifi); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="858" height="313" rx="18" fill="#0d1725" stroke="#3d5772" stroke-width="2"/>
+  <text class="heading" x="24" y="42">Motorized test arm data flow</text>
+  <g class="wire">
+    <path d="M205 110H230" marker-end="url(#arrow)"/>
+    <path d="M417 110H442" marker-end="url(#arrow)"/>
+    <path d="M629 110H654" marker-end="url(#arrow)"/>
+    <path class="wire-wifi" d="M536 149V213"/>
+    <path d="M442 256H417" marker-end="url(#arrow)"/>
+    <path d="M230 256H205" marker-end="url(#arrow)"/>
+  </g>
+  <g transform="translate(23 72)">
+    <rect class="sensor" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">Load Cell / Scale</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Force measurement</text>
+  </g>
+  <g transform="translate(235 72)">
+    <rect class="sensor" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">HX711</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Analog-to-digital converter</text>
+  </g>
+  <g transform="translate(447 72)">
+    <rect class="main" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">ESP32</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Microcontroller</text>
+  </g>
+  <g transform="translate(659 72)">
+    <rect class="motor" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">Motorized Actuator</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Test arm control</text>
+  </g>
+  <g transform="translate(447 218)">
+    <rect class="main" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">Wi-Fi Telemetry</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Force (N) · Torque (N·m)</text>
+  </g>
+  <g transform="translate(235 218)">
+    <rect class="sensor" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">Python DAQ</text>
+    <text class="note" x="89" y="54" text-anchor="middle">JSON data acquisition</text>
+  </g>
+  <g transform="translate(23 218)">
+    <rect class="sensor" width="178" height="76" rx="10"/>
+    <text class="label" x="89" y="33" text-anchor="middle">Analysis &amp; Plots</text>
+    <text class="note" x="89" y="54" text-anchor="middle">Statistics and visualization</text>
+  </g>
+</svg>
