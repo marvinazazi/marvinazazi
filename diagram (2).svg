@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="525" viewBox="0 0 1100 525" role="img" aria-labelledby="title desc">
+  <title id="title">Digital measurements in paper towel testing</title>
+  <desc id="desc">Weight force is measured before and after water uptake. In a separate tensile test, a force gauge measures the pull until rupture. Both tests use HX711 digitization, an ESP32, Wi-Fi transmission and automated Python analysis.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#3b5266"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; fill: #102a3e; }
+      .title { font-size: 35px; font-weight: 720; letter-spacing: -.6px; }
+      .panel-title { font-size: 24px; font-weight: 700; }
+      .node-title { font-size: 23px; font-weight: 700; }
+      .body { font-size: 16px; fill: #3b5266; }
+      .channel { font-size: 15px; font-weight: 700; }
+      .wifi { font-size: 14px; font-weight: 700; fill: #235b8c; }
+      .panel { fill: #fff; stroke: #d3dfeb; stroke-width: 1.5; }
+      .hardware { fill: #fff; stroke: #b4c6d7; stroke-width: 1.5; }
+      .wire { fill: none; stroke: #3b5266; stroke-width: 2.3; stroke-linejoin: round; }
+      .sketch { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .title,.node-title,.panel-title {fill:#edf4fb}.body {fill:#c1d0df;font-size:18px}.channel {fill:#77daca;letter-spacing:1.7px}.wire {stroke:#90a8bc}</style>
+  </defs>
+
+  <rect width="1100" height="525" rx="18" fill="#0d1825"/>
+  <text x="40" y="56" class="title">Paper towel testing</text>
+  <text x="41" y="86" class="body">Digital acquisition of force measurements</text>
+  <path d="M40 108H1060M550 132V328M40 349H1060" stroke="#415365"/>
+  <g transform="translate(40 150)">
+    <text class="panel-title">Water absorption</text>
+    <text class="body" y="32">Weight force before and after water uptake</text>
+    <g transform="translate(0 55)" class="sketch" stroke="#adbed0"><path d="M20 43L36 32H125L110 43ZM20 43V49H110L125 38V32M110 43V49"/><path d="M12 55H140L150 64H3ZM3 64V82H150V64"/><rect x="58" y="68" width="40" height="9" rx="2"/></g><text class="body" x="77" y="168" text-anchor="middle">Dry reading (N)</text><g transform="translate(235 55)" class="sketch" stroke="#6ddfce"><path d="M20 43L36 32H125L110 43ZM20 43V49H110L125 38V32M110 43V49"/><path d="M12 55H140L150 64H3ZM3 64V82H150V64"/><rect x="58" y="68" width="40" height="9" rx="2"/><path d="M64 22Q60 18 69 6Q80 19 74 23Q69 27 64 22Z" fill="#6ddfce"/></g><text class="body" x="312" y="168" text-anchor="middle">Wet reading (N)</text>
+    <path d="M166 111H212m-8 -6 8 6-8 6" class="sketch" stroke="#9bb0c3"/>
+  </g>
+  <g transform="translate(590 150)">
+    <text class="panel-title">Tensile test</text>
+    <text class="body" y="32">Motorized pull until the paper ruptures</text>
+    <g transform="translate(18 78)" class="sketch" stroke="#93bdf7">
+      <rect x="0" y="9" width="78" height="42" rx="6"/><rect x="13" y="19" width="50" height="19" rx="3"/><path d="M78 30H113M125 19H224L218 28L226 35L221 41H125ZM239 19H308V41H235L240 34L232 28Z"/><rect x="111" y="8" width="15" height="45" rx="2"/><rect x="308" y="8" width="15" height="45" rx="2"/><path d="M323 30H383m-10 -7 10 7-10 7"/>
+    </g><text class="body" y="168">Force gauge</text><text class="body" x="282" y="168">Pull direction</text>
+  </g>
+  <text class="channel" x="40" y="387">SHARED DATA ACQUISITION</text>
+  <g class="wire" stroke="#90a8bc"><path d="M254 437H349m-8 -6 8 6-8 6M605 437H746m-8 -6 8 6-8 6"/></g>
+  <text class="body" x="649" y="425">Wi-Fi</text>
+  <text class="node-title" x="40" y="444">HX711</text><text class="body" x="40" y="477">Digitizes sensor signals</text>
+  <text class="node-title" x="375" y="444">ESP32</text><text class="body" x="375" y="477">Transmits force readings</text>
+  <text class="node-title" x="770" y="444">Python</text><text class="body" x="770" y="477">Automated analysis and plots</text>
+</svg>
