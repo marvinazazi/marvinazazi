@@ -1,5 +1,21 @@
 <img src="./marvin-terminal-banner.svg" alt="Hi, I'm Marvin" width="100%">
 
+## 🏆 Automated Paper Towel Testing — 1st Place at Germany’s National Jugend testet 2025
+
+My teammate and I won **first place in the grades 6–9 category** of **Jugend testet 2025**, Germany’s national student testing competition organized by **Stiftung Warentest**. We compared five brands of kitchen paper towels on properties including tear resistance, absorbency, and lint shedding.
+
+- **Embedded control and sensing (ESP32 + HX711)** — We programmed an ESP32 to coordinate the motorized test arm with continuous load-cell readings. An HX711 24-bit analog-to-digital converter digitized the sensor signal, and we implemented tare and scale calibration.
+- **Wireless telemetry and Python data acquisition** — The ESP32 streamed **force readings in newtons (N)** and **torque values in newton-meters (N·m)** over **Wi-Fi** to a Python pipeline. We used NumPy, pandas, SciPy, and Matplotlib for automated logging, signal filtering, statistical analysis, and reproducible plots.
+
+This project sparked my interest in reproducible experiments and in building the systems that turn physical measurements into data I can analyze.
+
+**Award & press coverage**
+
+- [Official competition results — Stiftung Warentest](https://www.test.de/Jugend-testet-2025-Ausgezeichnete-Talente-6223403-0/)
+- [Newspaper feature on our project — Südkurier](https://www.suedkurier.de/region/hochrhein/bad-saeckingen/ganz-schoen-pfiffig-saeckinger-schueler-holen-ersten-preis-beim-bundeswettbewerb-jugend-testet;art372588,12430724)
+
+**Code and visualizations coming soon.**
+
 ## 🎯 What I'm working on
 
 ### 🤖 Voice-Controlled, AI-Assisted Robotic Arm with Uncertainty-Aware Control and Adaptive Grasp Recovery
@@ -31,18 +47,6 @@ I plan to validate the simulations against analytical trajectories in a uniform 
 **Focus:** Connecting physical explanations with numerical simulations, quantified numerical errors, and clear visualizations.
 
 **Status:** Planning and simulation design.
-
-## 🏆 Experimental work - 1st place in Germany’s national Jugend testet competition 
-
-Together with a teammate, I won first place nationally in **Jugend testet 2025**, a competition organized by **Stiftung Warentest**, Germany’s well-known independent consumer testing organization, for our investigation of kitchen paper towels.
-
-We programmed an ESP32 microcontroller to control a motorized test arm and wrote Python software to collect experimental data for data processing, statistical analysis, and visualization. This experience strengthened my interest in reproducible experiments, measurement, and the connection between hardware and data.
-
-https://www.suedkurier.de/region/hochrhein/bad-saeckingen/ganz-schoen-pfiffig-saeckinger-schueler-holen-ersten-preis-beim-bundeswettbewerb-jugend-testet;art372588,12430724
-
-https://www.test.de/Jugend-testet-2025-Ausgezeichnete-Talente-6223403-0/
-
-**Code and visualizations coming soon.**
 
 ## Languages and Tools
 
