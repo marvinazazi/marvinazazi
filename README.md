@@ -1,15 +1,22 @@
 <img src="./marvin-terminal-banner.svg" alt="Hi, I'm Marvin" width="100%">
 
-## 🏆 Automated Paper Towel Testing — 1st Place at Germany’s National Jugend testet 2025
+## 🏆 Automated Paper Towel Tests — 1st Place in Jugend testet 2025
 
-My teammate and I won **first place in the grades 6–9 category** of **Jugend testet 2025**, Germany’s national student testing competition organized by **Stiftung Warentest**. We compared five brands of kitchen paper towels on properties including tear resistance, absorbency, and lint shedding.
+My team-mate and I won **first place in the Years 6–9 category at Jugend testet 2025**, Germany's national schoolchildren’s testing competition organised by **Stiftung Warentest**.
 
-- **Embedded control and sensing (ESP32 + HX711)** — We programmed an ESP32 to coordinate the motorized test arm with continuous load-cell readings. An HX711 24-bit analog-to-digital converter digitized the sensor signal, and we implemented tare and scale calibration.
-- **Wireless telemetry and Python data acquisition** — The ESP32 streamed **force readings in newtons (N)** and **torque values in newton-meters (N·m)** over **Wi-Fi** to a Python pipeline. We used NumPy, pandas, SciPy, and Matplotlib for automated logging, signal filtering, statistical analysis, and reproducible plots.
+We experimentally evaluated five commercially available paper towel brands against various performance criteria, including tear resistance, absorbency and lint formation. For selected experiments, we developed bespoke automated measurement systems combining embedded electronics, sensor technology and computer-aided data analysis.
 
-![Paper towel absorbency and tensile tests with automated force measurements](./diagram%20%282%29.svg)
+- **Embedded Systems & Sensors** — ESP32-based motor control and calibrated load cell measurements using an HX711 24-bit ADC.
 
-This project sparked my interest in reproducible experiments and in building the systems that turn physical measurements into data I can analyze.
+- **Experimental Testing** — Automated force measurements in newtons (N) to quantify absorbency and tear strength.
+
+- **Scientific Computing** — Wireless data acquisition via Wi-Fi, automated data logging, signal processing, statistical analysis and visualisation using Python, NumPy, pandas, SciPy and Matplotlib.
+
+<p align="center">
+  <img src="./diagram%20(2).svg" alt="Experimental methodology and digital data acquisition architecture" width="100%">
+</p>
+
+This project has further strengthened my interest in **experimental physics, scientific computing and automated measurement systems**.
 
 **Award & press coverage**
 
