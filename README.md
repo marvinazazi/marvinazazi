@@ -6,9 +6,9 @@ My team-mate and I won **first place in the grades 6–9 category of Jugend test
 
 We compared five commercially available paper towel brands. As part of the wider investigation, we built test rigs to measure water absorption and tensile force and to study how the towels held up during wiping.
 
-- **Water absorption** — We measured each sample’s weight in newtons before and after it absorbed water. The difference between the two readings gave us the weight of the water absorbed.
-- **Tensile testing** — A motorised arm pulled each sample until it tore, while a force gauge recorded the tensile force in newtons.
-- **Simulated hand wiping** — A reciprocating drive moved the paper back and forth across a surface to approximate the motion of wiping by hand. This allowed us to assess, among other things, whether the paper tore during wiping and how readily it shed lint.
+- **Embedded Systems & Sensors** — We used ESP32 microcontrollers to control the test equipment, collect sensor readings and transmit them over Wi-Fi to Python.
+- **Experimental Testing** — We built custom test rigs to automate data collection for the experiments. An HX711 24-bit analogue-to-digital converter digitised the load cell signals.
+- **Scientific Computing** — We used Python with NumPy, pandas, SciPy and Matplotlib for automated data logging, signal processing, statistical analysis and visualisation.
 
 For the two force-based tests, an **HX711 24-bit ADC** digitised the sensor signals, and an **ESP32** transmitted the readings over Wi-Fi. Our **Python** pipeline logged and processed the data and produced statistical summaries and plots using NumPy, pandas, SciPy and Matplotlib.
 
