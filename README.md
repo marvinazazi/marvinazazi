@@ -10,20 +10,18 @@ We compared five commercially available paper towel brands. As part of the wider
 - **Experimental Testing** — We built custom test rigs to automate data collection for the experiments. An **HX711 24-bit ADC** (analogue-to-digital) converter digitised the load cell signals.
 - **Scientific Computing** — We used **Python** with NumPy, pandas, SciPy and Matplotlib for automated data logging, signal processing, statistical analysis and visualisation.
 
-<p align="center">
-  <img src="./diagram%20(2).svg" alt="Three paper towel experiments: water absorption from dry and wet force readings, tensile force until rupture, and a reciprocating rig for simulated hand wiping." width="100%">
-</p>
-
 This project strengthened my interest in **experimental physics, scientific computing and automated measurement systems**.
-
-**Code and visualisations coming soon.**
 
 **Award & press coverage**
 
 - [Official competition results — Stiftung Warentest](https://www.test.de/Jugend-testet-2025-Ausgezeichnete-Talente-6223403-0/)
 - [Newspaper feature on our project — Südkurier](https://www.suedkurier.de/region/hochrhein/bad-saeckingen/ganz-schoen-pfiffig-saeckinger-schueler-holen-ersten-preis-beim-bundeswettbewerb-jugend-testet;art372588,12430724)
 
-**Code and visualizations coming soon.**
+
+**Detailed documentation coming soon.**
+<p align="center">
+  <img src="./diagram%20(2).svg" alt="Three paper towel experiments: water absorption from dry and wet force readings, tensile force until rupture, and a reciprocating rig for simulated hand wiping." width="100%">
+</p>
 
 ## 🎯 What I'm working on
 
