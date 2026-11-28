@@ -2,21 +2,23 @@
 
 ## 🏆 Automated Paper Towel Tests — 1st Place in Jugend testet 2025
 
-My team-mate and I won **first place in the Years 6–9 category at Jugend testet 2025**, Germany's national schoolchildren’s testing competition organised by **Stiftung Warentest**.
+My team-mate and I won **first place in the grades 6–9 category of Jugend testet 2025**, Germany’s national student testing competition organised by **Stiftung Warentest**.
 
-We experimentally evaluated five commercially available paper towel brands against various performance criteria, including tear resistance, absorbency and lint formation. For selected experiments, we developed bespoke automated measurement systems combining embedded electronics, sensor technology and computer-aided data analysis.
+We compared five commercially available paper towel brands. As part of the wider investigation, we built test rigs to measure water absorption and tensile force and to study how the towels held up during wiping.
 
-- **Embedded Systems & Sensors** — ESP32-based motor control and calibrated load cell measurements using an HX711 24-bit ADC.
+- **Water absorption** — We measured each sample’s weight in newtons before and after it absorbed water. The difference between the two readings gave us the weight of the water absorbed.
+- **Tensile testing** — A motorised arm pulled each sample until it tore, while a force gauge recorded the tensile force in newtons.
+- **Simulated hand wiping** — A reciprocating drive moved the paper back and forth across a surface to approximate the motion of wiping by hand. This allowed us to assess, among other things, whether the paper tore during wiping and how readily it shed lint.
 
-- **Experimental Testing** — Automated force measurements in newtons (N) to quantify absorbency and tear strength.
-
-- **Scientific Computing** — Wireless data acquisition via Wi-Fi, automated data logging, signal processing, statistical analysis and visualisation using Python, NumPy, pandas, SciPy and Matplotlib.
+For the two force-based tests, an **HX711 24-bit ADC** digitised the sensor signals, and an **ESP32** transmitted the readings over Wi-Fi. Our **Python** pipeline logged and processed the data and produced statistical summaries and plots using NumPy, pandas, SciPy and Matplotlib.
 
 <p align="center">
-  <img src="./diagram%20(2).svg" alt="Experimental methodology and digital data acquisition architecture" width="100%">
+  <img src="./diagram%20(2).svg" alt="Three paper towel experiments: water absorption from dry and wet force readings, tensile force until rupture, and a reciprocating rig for simulated hand wiping." width="100%">
 </p>
 
-This project has further strengthened my interest in **experimental physics, scientific computing and automated measurement systems**.
+This project strengthened my interest in **experimental physics, scientific computing and automated measurement systems**.
+
+**Code and visualisations coming soon.**
 
 **Award & press coverage**
 
