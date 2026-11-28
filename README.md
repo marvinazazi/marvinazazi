@@ -6,11 +6,9 @@ My team-mate and I won **first place in the grades 6–9 category of Jugend test
 
 We compared five commercially available paper towel brands. As part of the wider investigation, we built test rigs to measure water absorption and tensile force and to study how the towels held up during wiping.
 
-- **Embedded Systems & Sensors** — We used ESP32 microcontrollers to control the test equipment, collect sensor readings and transmit them over Wi-Fi to Python.
-- **Experimental Testing** — We built custom test rigs to automate data collection for the experiments. An HX711 24-bit analogue-to-digital converter digitised the load cell signals.
-- **Scientific Computing** — We used Python with NumPy, pandas, SciPy and Matplotlib for automated data logging, signal processing, statistical analysis and visualisation.
-
-For the two force-based tests, an **HX711 24-bit ADC** digitised the sensor signals, and an **ESP32** transmitted the readings over Wi-Fi. Our **Python** pipeline logged and processed the data and produced statistical summaries and plots using NumPy, pandas, SciPy and Matplotlib.
+- **Embedded Systems & Sensors** — We used **ESP32** microcontrollers to control the test equipment, collect sensor readings and transmit them over Wi-Fi to Python.
+- **Experimental Testing** — We built custom test rigs to automate data collection for the experiments. An **HX711 24-bit ADC** (analogue-to-digital) converter digitised the load cell signals.
+- **Scientific Computing** — We used **Python** with NumPy, pandas, SciPy and Matplotlib for automated data logging, signal processing, statistical analysis and visualisation.
 
 <p align="center">
   <img src="./diagram%20(2).svg" alt="Three paper towel experiments: water absorption from dry and wet force readings, tensile force until rupture, and a reciprocating rig for simulated hand wiping." width="100%">
