@@ -19,9 +19,6 @@ This project strengthened my interest in **experimental physics, scientific comp
 
 
 **Detailed documentation coming soon.**
-<p align="center">
-  <img src="./diagram%20(2).svg" alt="Three paper towel experiments: water absorption from dry and wet force readings, tensile force until rupture, and a reciprocating rig for simulated hand wiping." width="100%">
-</p>
 
 ## 🎯 What I'm working on
 
